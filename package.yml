@@ -1,6 +1,6 @@
-# upstream: 2aac45ea5d
+# upstream: 2f24139424
 package: community.lazycat.app.word-atlas
-version: 1.0.8
+version: 1.0.9
 name: Word Atlas
 description: "Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review"
 author: designfuchen
